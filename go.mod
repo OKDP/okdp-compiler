@@ -3,11 +3,11 @@ module github.com/okdp/okdp-compiler
 go 1.27.3
 
 require (
-	cel.dev/cel-go v0.33.2
+	cel.dev/cel-go v0.33.4
 	github.com/okdp/cel2yaml v0.2.0
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	go.yaml.in/yaml/v3 v3.0.6
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	sigs.k8s.io/yaml v1.6.0
 )
 
